@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form novalidate>
+        <div class="input-container">
+          <label for="email">email</label>
+          <input required class="default" type="email" id="email" />
+          <span></span>
+        </div>
+        <div class="input-container">
+          <label for="city">city</label>
+          <input required class="default" type="text" id="city" />
+          <span></span>
+        </div>
+        <div class="input-container">
+          <label for="postal-code">postal code</label>
+          <input required class="default" type="text" id="postal-code" />
+          <span></span>
+        </div>
+        <div class="input-container">
+          <label for="password">password</label>
+          <input required class="default" type="password" id="password" />
+          <span></span>
+        </div>
+        <div class="input-container">
+          <label for="confirm-password">confirm password</label>
+          <input
+            required
+            class="default"
+            type="password"
+            id="confirm-password"
+          />
+          <span></span>
+        </div>
+
+        <button type="submit">submit</button>
+      </form>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
